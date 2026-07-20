@@ -166,9 +166,9 @@ DecodeLabs-Project1-Advanced-EDA/
 
 Computer Science Student | Aspiring AI Engineer & Data Scientist
 
-GitHub: *([Add your GitHub profile link](https://github.com/AWAIS3838))*
+GitHub: *([GitHub Profile](https://github.com/AWAIS3838))*
 
-LinkedIn: *([Add your LinkedIn profile link](https://www.linkedin.com/in/awais-khatti-b34a243a1))*
+LinkedIn: *([LinkedIn Profile](https://www.linkedin.com/in/awais-khatti-b34a243a1))*
 
 ---
 
