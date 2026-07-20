@@ -116,8 +116,8 @@ DecodeLabs-Project1-Advanced-EDA/
 │
 ├── data/
 │   ├── raw_data.xlsx
+│   ├── raw_data.csv
 │   └── cleaned_data.xlsx
-|   └── cleaned_data.csv
 │
 ├── notebooks/
 │   └── Project1_EDA.ipynb
